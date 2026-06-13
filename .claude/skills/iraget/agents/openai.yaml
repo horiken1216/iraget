@@ -1,0 +1,4 @@
+interface:
+  display_name: "Iraget"
+  short_description: "Find random Irasutoya image URLs"
+  default_prompt: "Use $iraget to find one Irasutoya image URL for 猫."
